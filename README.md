@@ -3,7 +3,7 @@
 A beginner-friendly calculator project built first in **C** and then recreated as an interactive web application using **HTML, CSS, and JavaScript**.
 
 ## 🔗 Live Demo
-Try the web calculator here: [https://github.io](https://github.io)
+Try the web calculator here: https://vp6wgjc29d-hub.github.io/C-Calculator/
 
 ---
 
@@ -40,7 +40,7 @@ This project demonstrates how core programming logic stays the same across diffe
 ## 🚀 How to Run
 
 ### Web Version
-1. Open the [Live Demo](https://github.io) in any browser, **or**
+1. Open the https://vp6wgjc29d-hub.github.io/C-Calculator/ in any browser, **or**
 2. Download the repository and double-click `index.html`.
 
 ### C Program
