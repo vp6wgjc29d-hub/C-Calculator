@@ -73,3 +73,20 @@ button:hover {
 .equal:hover {
     background-color: #218838;
 }
+.helper-box {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #333;
+    color: #e0e0e0;
+    border-radius: 6px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.helper-box strong {
+    color: #ff9500;
+}
+
+.helper-box p {
+    margin: 5px 0 0 0;
+}
