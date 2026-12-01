@@ -1,68 +1,76 @@
-// Variables to store numbers and operator (just like in C!)
 let num1 = "";
 let num2 = "";
 let operator = "";
 
 const display = document.getElementById("display");
+const explanation = document.getElementById("explanation");
 
-// Function to add clicked numbers to the screen
 function appendNumber(number) {
     if (operator === "") {
         num1 += number;
         display.value = num1;
+        explanation.textContent = `First number entered: ${num1}. Now pick an operator (+, -, *, /).`;
     } else {
         num2 += number;
         display.value = num2;
+        explanation.textContent = `Ready to calculate: ${num1} ${operator} ${num2}. Press '=' for the answer.`;
     }
 }
 
-// Function to save the chosen operator (+, -, *, /)
 function chooseOperator(op) {
-    if (num1 === "") return; // Don't allow operator before first number
+    if (num1 === "") {
+        explanation.textContent = "Please enter a number first before choosing an operator!";
+        return;
+    }
     operator = op;
+    explanation.textContent = `Operator '${op}' selected. Now enter your second number.`;
 }
 
-// Function to perform the calculation using switch-case
 function calculate() {
     if (num1 === "" || num2 === "" || operator === "") return;
 
-    // Convert text strings to floating-point numbers
     let n1 = parseFloat(num1);
     let n2 = parseFloat(num2);
     let result = 0;
+    let stepText = "";
 
     switch (operator) {
         case '+':
             result = n1 + n2;
+            stepText = `Addition: Added ${n1} and ${n2} to get ${result}.`;
             break;
         case '-':
             result = n1 - n2;
+            stepText = `Subtraction: Subtracted ${n2} from ${n1} to get ${result}.`;
             break;
         case '*':
             result = n1 * n2;
+            stepText = `Multiplication: Multiplied ${n1} by ${n2} to get ${result}.`;
             break;
         case '/':
             if (n2 === 0) {
+                explanation.textContent = "Error: Division by zero is undefined in math!";
                 alert("Cannot divide by zero!");
                 clearDisplay();
                 return;
             }
             result = n1 / n2;
+            stepText = `Division: Divided ${n1} into ${n2} equal parts to get ${result}.`;
             break;
     }
 
     display.value = result;
-    
-    // Reset variables so you can keep calculating with the result
+    explanation.textContent = stepText;
+
     num1 = result.toString();
     num2 = "";
     operator = "";
 }
 
-// Function to reset everything when 'C' is clicked
 function clearDisplay() {
     num1 = "";
     num2 = "";
     operator = "";
     display.value = "";
+    explanation.textContent = "Display cleared! Enter a new number to start.";
 }
