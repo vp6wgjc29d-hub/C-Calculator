@@ -1,4 +1,4 @@
-# Simple Calculator (C & Web Version)
+ # Simple Calculator (C & Web Version)
 
 A beginner-friendly calculator project built first in **C** and then recreated as an interactive web application using **HTML, CSS, and JavaScript**.
 
@@ -7,19 +7,33 @@ Try the web calculator here: [https://github.io](https://github.io)
 
 ---
 
+## 🧠 How It Works (C vs. JavaScript)
+This project demonstrates how core programming logic stays the same across different languages:
+
+1. **Storing Input:**
+   - **In C:** Uses `scanf()` to read `num1`, `operator`, and `num2` from the terminal.
+   - **In JavaScript:** Uses button click functions (`appendNumber()` and `chooseOperator()`) to store `num1`, `operator`, and `num2` as variables.
+2. **Decision Making (`switch-case`):**
+   - Both versions use a `switch (operator)` statement to match `+`, `-`, `*`, or `/` and run the matching math operation.
+3. **Displaying Output:**
+   - **In C:** Uses `printf()` to print the answer in the console.
+   - **In JavaScript:** Updates the HTML `<input>` screen (`display.value = result`) and displays a step-by-step explanation.
+
+---
+
 ## ✨ Features
 - Addition (`+`), Subtraction (`-`), Multiplication (`*`), and Division (`/`)
 - Division-by-zero error handling
+- Built-in **Step-by-Step Math Helper** that explains every calculation
 - Clear (`C`) button to reset calculations
-- Clean, responsive button grid layout
 
 ---
 
 ## 📂 Project Files
 - `calculator.c` — Console-based calculator written in C using `switch-case`
-- `index.html` — Structure and buttons for the web calculator
+- `index.html` — Structure, buttons, and explanation box for the web calculator
 - `style.css` — Styling and layout for the calculator interface
-- `script.js` — Calculation logic and button handling in JavaScript
+- `script.js` — Calculation logic and helper explanations in JavaScript
 
 ---
 
@@ -38,11 +52,3 @@ Try the web calculator here: [https://github.io](https://github.io)
    ```bash
    ./calculator
    ```
-
----
-
-## 🛠️ Technologies Used
-- C
-- HTML5
-- CSS3
-- JavaScript
