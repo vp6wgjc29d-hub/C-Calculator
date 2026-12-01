@@ -14,20 +14,20 @@ body {
 }
 
 .calculator {
-    background-color: #1e293b;
+    background-color: #ffffff;
     padding: 28px;
-    border-radius: 20px;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
-    border: 1px solid #334155;
+    border-radius: 24px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
     width: 340px;
 }
+
 .calc-title {
-    color: #f8fafc;
+    color: #0f172a;
     text-align: center;
-    margin: 0 0 16px 0;
+    margin: 0 0 18px 0;
     font-size: 22px;
-    font-weight: 600;
-    letter-spacing: 1px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
 }
 
 #display {
@@ -38,10 +38,10 @@ body {
     text-align: right;
     margin-bottom: 20px;
     padding: 10px 16px;
-    border: 2px solid #334155;
-    border-radius: 12px;
-    background-color: #0f172a;
-    color: #f8fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    background-color: #f1f5f9;
+    color: #0f172a;
     letter-spacing: 1px;
 }
 
@@ -56,15 +56,15 @@ button {
     font-size: 20px;
     font-weight: 600;
     border: none;
-    border-radius: 12px;
+    border-radius: 14px;
     cursor: pointer;
-    background-color: #334155;
-    color: #f8fafc;
+    background-color: #e2e8f0;
+    color: #1e293b;
     transition: transform 0.1s ease, background-color 0.2s ease;
 }
 
 button:hover {
-    background-color: #475569;
+    background-color: #cbd5e1;
     transform: translateY(-2px);
 }
 
@@ -74,11 +74,11 @@ button:active {
 
 .operator {
     background-color: #f59e0b;
-    color: #0f172a;
+    color: #ffffff;
 }
 
 .operator:hover {
-    background-color: #fbbf24;
+    background-color: #d97706;
 }
 
 .clear {
@@ -87,31 +87,31 @@ button:active {
 }
 
 .clear:hover {
-    background-color: #f87171;
+    background-color: #dc2626;
 }
 
 .equal {
     background-color: #10b981;
-    color: #0f172a;
+    color: #ffffff;
 }
 
 .equal:hover {
-    background-color: #34d399;
+    background-color: #059669;
 }
 
 .helper-box {
     margin-top: 20px;
     padding: 14px;
-    background-color: #0f172a;
-    border-left: 4px solid #38bdf8;
-    color: #cbd5e1;
+    background-color: #f0f9ff;
+    border-left: 4px solid #0284c7;
+    color: #334155;
     border-radius: 10px;
     font-size: 14px;
     line-height: 1.5;
 }
 
 .helper-box strong {
-    color: #38bdf8;
+    color: #0284c7;
     font-size: 15px;
 }
 
